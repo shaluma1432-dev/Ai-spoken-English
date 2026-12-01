@@ -1,6 +1,6 @@
 {
   "appId": "com.fluentpulse.spokenenglish",
-  "appName": "FluentPulse AI",
+  "appName": "AI Spoken English",
   "webDir": "dist",
   "server": {
     "androidScheme": "http",

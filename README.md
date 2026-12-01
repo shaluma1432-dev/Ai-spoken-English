@@ -1,4 +1,4 @@
-# FluentPulse AI — Spoken English Learning Web Application
+# AI Spoken English — Learning Web Application
 
 A complete full-stack AI Spoken English Learning platform built with **React (Vite)**, **Python Flask**, **Firebase (Authentication + Cloud Firestore)**, and the **OpenAI API**.
 

@@ -65,7 +65,7 @@ export default function WelcomePage() {
             <span className="brand-icon">
               <Sparkles size={20} />
             </span>
-            <span>FluentPulse AI</span>
+            <span>AI Spoken English</span>
           </Link>
 
           <div style={{ display: "flex", gap: 12, alignItems: "center" }}>

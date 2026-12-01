@@ -11,7 +11,7 @@ export default function ProtectedRoute({ children }) {
       <div className="center-loader">
         <div className="spinner" />
         <p style={{ color: "var(--text-secondary)", fontWeight: 500 }}>
-          Loading your FluentPulse studio...
+          Loading your AI Spoken English studio...
         </p>
       </div>
     );

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">FluentPulse AI</string>
-    <string name="title_activity_main">FluentPulse AI</string>
+    <string name="app_name">AI Spoken English</string>
+    <string name="title_activity_main">AI Spoken English</string>
     <string name="package_name">com.fluentpulse.spokenenglish</string>
     <string name="custom_url_scheme">com.fluentpulse.spokenenglish</string>
 </resources>

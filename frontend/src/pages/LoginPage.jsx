@@ -40,7 +40,7 @@ export default function LoginPage() {
           <span className="brand-icon">
             <Sparkles size={20} />
           </span>
-          <span>FluentPulse AI</span>
+          <span>AI Spoken English</span>
         </Link>
 
         <div>
@@ -157,7 +157,7 @@ export default function LoginPage() {
               color: "var(--text-secondary)",
             }}
           >
-            New to FluentPulse AI?{" "}
+            New to AI Spoken English?{" "}
             <Link
               to="/register"
               style={{ color: "var(--indigo-600)", fontWeight: 700 }}

@@ -61,7 +61,7 @@ export default function AppLayout({ children }) {
             <span className="brand-icon">
               <Sparkles size={20} />
             </span>
-            <span>FluentPulse AI</span>
+            <span>AI Spoken English</span>
           </NavLink>
           <button
             className="btn-ghost btn-sm"
@@ -151,7 +151,7 @@ export default function AppLayout({ children }) {
             Menu
           </button>
           <span style={{ fontWeight: 800, color: "var(--indigo-600)" }}>
-            FluentPulse AI
+            AI Spoken English
           </span>
           <button className="btn btn-ghost btn-sm" onClick={handleLogout}>
             <LogOut size={16} />

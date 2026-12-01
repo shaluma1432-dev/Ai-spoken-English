@@ -71,7 +71,7 @@ export default function ForgotPasswordPage() {
           <span className="brand-icon">
             <Sparkles size={20} />
           </span>
-          <span>FluentPulse AI</span>
+          <span>AI Spoken English</span>
         </Link>
 
         <div>

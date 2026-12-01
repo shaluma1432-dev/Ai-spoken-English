@@ -86,7 +86,7 @@ def create_app() -> Flask:
     def index():
         return jsonify(
             {
-                "service": "FluentPulse AI Spoken English Backend",
+                "service": "AI Spoken English Backend",
                 "status": "running",
                 "frontend_url": "http://localhost:5173",
                 "health_url": "/api/health",
